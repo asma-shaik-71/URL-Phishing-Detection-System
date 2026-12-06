@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large datasets (download steps will be in the README)
+dataset.csv
+tranco.csv
+
+# Local files
+temp_preview.png
+.env
+config/
+
+# Editor / OS
+.vscode/
+Thumbs.db
